@@ -1,4 +1,4 @@
-# UniProj-EducationalApp
+# UniProj-Compiler
 
 A semester-long compiler project written in Python for a custom course language. The full language specification is available in [the language spec](./extras/spec.md).
 
